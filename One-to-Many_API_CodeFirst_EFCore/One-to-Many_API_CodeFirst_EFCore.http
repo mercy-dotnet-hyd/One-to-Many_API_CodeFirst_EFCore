@@ -1,0 +1,6 @@
+@One_to_Many_API_CodeFirst_EFCore_HostAddress = http://localhost:5196
+
+GET {{One_to_Many_API_CodeFirst_EFCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
